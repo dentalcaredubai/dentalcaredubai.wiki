@@ -1,0 +1,13 @@
+Dubai is a charming destination that attracts many tourists every year, but it is also an ideal destination for the best orthodontic treatment. A lot of people are hesitant to smile freely because of discolored teeth. They seek for brighter and whiter teeth for which the Teeth whitening Dubai treatment is quite popular. It is also a safe process. Teeth whitening is all about bleaching the teeth to make it lighter and it can also lighten the present color with the help of existing shades.
+
+Why Dubai?
+
+The [Teeth whitening Dubai](http://dentalcaredubai.com/dental-services/teeth-whitening/) treatment is ideal for those who want bright and white teeth. Teeth whitening should only be done by an experienced dentist who is a professional as this may put your dental health at risk. In Dubai, the doctors will closely examine the teeth and see if you are capable to go for teeth whitening. They will not put your dental or oral health at risk and will highlight the complications if any. Complications may arise only in rare situations but Dubai doctors will always let the patient know the complete detail before they pursue with the teeth whitening procedure. 
+
+People should avoid going to salons or taking home whitening dental kits as these can include a lot of risk. The teeth should be examined by a professional dentist only to get best results. 
+
+The process:
+
+For [teeth whitening](http://dentalcaredubai.com/dental-services/teeth-whitening/), there are two most suitable procedures offered for best results. Firstly you can choose for the home treatment where you would need to wear the light weight custom made trays with bleaching gel on your teeth everyday for 30 to 60 minutes every day for two to three weeks. Secondly you can choose laser whitening or zoom where zoom uses the light activated agent with hydrogen peroxide bleaching gel. In this process the light will shine on the teeth for 15 minutes and you would need to do 4 sittings in this. The total number of sittings can be completed within a day. 
+
+The other process is laser whitening but instead of light, laser is used for whitening the teeth and the process will take around 30 minutes to complete. Those patients who want Teeth whitening Dubai treatment completed within a few hours instead of wearing the trays can go for this treatment. The results will be same and you will get to see that the Dubai hospitals have a comfortable and relaxing environment where the treatment will take place and after a few hours you will be able to return home. The treatment is of high quality and doctors offers promising results. The treatment cost is also very nominal. So, fix an appointment today with the dentist in Dubai and enjoy white teeth without any risk. 
