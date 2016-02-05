@@ -16,7 +16,6 @@ At **Cocoona Dental Services**, Dentistry speaks the truth YOU & not just your t
 Villa 898, AL RAAJI Street, 
 Al Wasl Road, Dubai. UAE 
 Phone: +971 04 388 4589 
-postal code : 971
 PO Box : 73279
 E-Mail: info@cocoona.ae 
 Web: [http://dentalcaredubai.com](http://dentalcaredubai.com)
